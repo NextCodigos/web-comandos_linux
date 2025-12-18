@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos de Bash - Comandos y Ejercicios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-terminal"></i> Recursos de Bash</h1>
+            <p class="subtitle">Comandos esenciales y ejercicios prácticos para dominar la terminal</p>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h2>¿Por qué aprender Bash?</h2>
+                <p>Bash (Bourne Again Shell) es el intérprete de comandos por defecto en la mayoría de distribuciones Linux y macOS. Dominarlo te permitirá automatizar tareas, gestionar sistemas y aumentar tu productividad como desarrollador o administrador de sistemas.</p>
+            </section>
+
+            <div class="resources-grid">
+                <!-- Hoja de comandos -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Hoja de Comandos Bash</h3>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>30 comandos esenciales</strong> explicados con ejemplos prácticos. Incluye operaciones con archivos, permisos, redirecciones y manejo de procesos.</p>
+                        <div class="features">
+                            <span><i class="fas fa-check"></i> Comandos básicos</span>
+                            <span><i class="fas fa-check"></i> PDF descargable</span>
+                            <span><i class="fas fa-check"></i> Ejemplos prácticos</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-visit" onclick="visitResource('commands')">
+                            <i class="fas fa-external-link-alt"></i> Visitar Sitio
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Curso con ejercicios -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Curso con Ejercicios Resueltos</h3>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Ejercicios de básico a avanzado</strong> con soluciones paso a paso. Desde "Hola Mundo" hasta scripts complejos con funciones y condicionales.</p>
+                        <div class="levels">
+                            <span class="level beginner">Básico</span>
+                            <span class="level intermediate">Intermedio</span>
+                            <span class="level advanced">Avanzado</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-visit" onclick="visitResource('course')">
+                            <i class="fas fa-external-link-alt"></i> Visitar Sitio
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 100 Ejercicios -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>100 Ejercicios de Consola</h3>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Práctica intensiva</strong> con casi 100 ejercicios para dominar la consola Unix/Linux. Ideal para reforzar el uso del terminal día a día.</p>
+                        <div class="features">
+                            <span><i class="fas fa-hashtag"></i> 100 ejercicios</span>
+                            <span><i class="fas fa-file-code"></i> Práctica guiada</span>
+                            <span><i class="fas fa-rocket"></i> Para principiantes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-visit" onclick="visitResource('exercises')">
+                            <i class="fas fa-external-link-alt"></i> Visitar Sitio
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="instructions">
+                <h2><i class="fas fa-lightbulb"></i> Recomendaciones de Uso</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <p>Usa la <strong>hoja de comandos</strong> como referencia rápida para consultar sintaxis</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <p>Sigue el <strong>curso de ejercicios</strong> en orden, practicando cada concepto</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <p>Complementa con los <strong>100 ejercicios</strong> para afianzar tu soltura en el terminal</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="terminal-preview">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="close"></span>
+                        <span class="minimize"></span>
+                        <span class="maximize"></span>
+                    </div>
+                    <span class="terminal-title">bash -- Ejemplo de comando</span>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="prompt">$</span> ls -la</p>
+                    <p><span class="prompt">$</span> grep "error" log.txt</p>
+                    <p><span class="prompt">$</span> chmod +x script.sh</p>
+                    <p><span class="prompt">$</span> <span class="cursor">▋</span></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Recursos en español • Totalmente gratuitos • Última actualización: 2024</p>
+            <p class="bash-quote">"En la terminal, el poder está en tus manos"</p>
+        </footer>
+    </div>
+
+    <!-- Modal para confirmación -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <h3><i class="fas fa-external-link-alt"></i> Redireccionando</h3>
+            <p id="modalText">Serás redirigido al recurso seleccionado.</p>
+            <div class="modal-buttons">
+                <button id="cancelBtn" class="btn-secondary">Cancelar</button>
+                <button id="confirmBtn" class="btn-primary">Continuar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
